@@ -85,6 +85,14 @@ export const projectConfigs: ProjectConfig[] = [
     repo: 'ryazlee/lombard-party',
   },
   {
+    id: 'pokeballers',
+    repo: 'ryazlee/pokeballers',
+  },
+  {
+    id: 'ryan-finances',
+    repo: 'ryazlee/ryan-finances',
+  },
+  {
     id: 'ride-mates',
     repo: 'ryazlee/ride-mates',
   },
